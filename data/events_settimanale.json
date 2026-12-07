@@ -1,93 +1,5 @@
 [
   {
-    "date": "2026-11-29",
-    "start": "13:30",
-    "end": "19:30",
-    "title": "V-Negozio",
-    "notes": "",
-    "uid": "2026-11-29-13:30-V-Negozio@effiplan-html"
-  },
-  {
-    "date": "2026-11-30",
-    "start": "14:30",
-    "end": "19:30",
-    "title": "V-Negozio",
-    "notes": "",
-    "uid": "2026-11-30-14:30-V-Negozio@effiplan-html"
-  },
-  {
-    "date": "2026-11-30",
-    "start": "19:30",
-    "end": "20:00",
-    "title": "P-General",
-    "notes": "",
-    "uid": "2026-11-30-19:30-P-General@effiplan-html"
-  },
-  {
-    "date": "2026-11-30",
-    "start": "20:30",
-    "end": "22:00",
-    "title": "RIUNIONE",
-    "notes": "tag",
-    "uid": "2026-11-30-20:30-RIUNIONE@effiplan-html"
-  },
-  {
-    "date": "2026-12-01",
-    "start": "08:30",
-    "end": "09:30",
-    "title": "A-Cashier",
-    "notes": "",
-    "uid": "2026-12-01-08:30-A-Cashier@effiplan-html"
-  },
-  {
-    "date": "2026-12-01",
-    "start": "09:30",
-    "end": "14:30",
-    "title": "V-Negozio",
-    "notes": "",
-    "uid": "2026-12-01-09:30-V-Negozio@effiplan-html"
-  },
-  {
-    "date": "2026-12-04",
-    "start": "15:30",
-    "end": "18:00",
-    "title": "V-Negozio",
-    "notes": "",
-    "uid": "2026-12-04-15:30-V-Negozio@effiplan-html"
-  },
-  {
-    "date": "2026-12-04",
-    "start": "18:00",
-    "end": "20:00",
-    "title": "TRUCKTOPEG",
-    "notes": "",
-    "uid": "2026-12-04-18:00-TRUCKTOPEG@effiplan-html"
-  },
-  {
-    "date": "2026-12-05",
-    "start": "08:30",
-    "end": "09:30",
-    "title": "A-Cashier",
-    "notes": "",
-    "uid": "2026-12-05-08:30-A-Cashier@effiplan-html"
-  },
-  {
-    "date": "2026-12-05",
-    "start": "09:30",
-    "end": "14:30",
-    "title": "V-Negozio",
-    "notes": "",
-    "uid": "2026-12-05-09:30-V-Negozio@effiplan-html"
-  },
-  {
-    "date": "2026-12-05",
-    "start": "15:30",
-    "end": "17:30",
-    "title": "V-Negozio",
-    "notes": "",
-    "uid": "2026-12-05-15:30-V-Negozio@effiplan-html"
-  },
-  {
     "date": "2026-12-06",
     "start": "14:15",
     "end": "19:15",
@@ -102,5 +14,85 @@
     "title": "A-Cashier",
     "notes": "",
     "uid": "2026-12-06-19:15-A-Cashier@effiplan-html"
+  },
+  {
+    "date": "2026-12-07",
+    "start": "14:15",
+    "end": "16:30",
+    "title": "V-Negozio",
+    "notes": "",
+    "uid": "2026-12-07-14:15-V-Negozio@effiplan-html"
+  },
+  {
+    "date": "2026-12-07",
+    "start": "16:30",
+    "end": "19:30",
+    "title": "TRUCKTOPEG",
+    "notes": "",
+    "uid": "2026-12-07-16:30-TRUCKTOPEG@effiplan-html"
+  },
+  {
+    "date": "2026-12-07",
+    "start": "19:30",
+    "end": "20:15",
+    "title": "P-General",
+    "notes": "",
+    "uid": "2026-12-07-19:30-P-General@effiplan-html"
+  },
+  {
+    "date": "2026-12-08",
+    "start": "08:30",
+    "end": "09:30",
+    "title": "P-General",
+    "notes": "",
+    "uid": "2026-12-08-08:30-P-General@effiplan-html"
+  },
+  {
+    "date": "2026-12-08",
+    "start": "09:30",
+    "end": "14:30",
+    "title": "V-Negozio",
+    "notes": "",
+    "uid": "2026-12-08-09:30-V-Negozio@effiplan-html"
+  },
+  {
+    "date": "2026-12-10",
+    "start": "14:15",
+    "end": "19:15",
+    "title": "V-Negozio",
+    "notes": "",
+    "uid": "2026-12-10-14:15-V-Negozio@effiplan-html"
+  },
+  {
+    "date": "2026-12-10",
+    "start": "19:15",
+    "end": "20:15",
+    "title": "A-Cashier",
+    "notes": "",
+    "uid": "2026-12-10-19:15-A-Cashier@effiplan-html"
+  },
+  {
+    "date": "2026-12-12",
+    "start": "13:30",
+    "end": "19:30",
+    "title": "V-FITNESS-",
+    "notes": "",
+    "uid": "2026-12-12-13:30-V-FITNESS-@effiplan-html"
+  },
+  {
+    "date": "2026-12-13",
+    "start": "08:30",
+    "end": "09:30",
+    "title": "A-Cashier",
+    "notes": "",
+    "uid": "2026-12-13-08:30-A-Cashier@effiplan-html"
+  },
+  {
+    "date": "2026-12-13",
+    "start": "09:30",
+    "end": "14:30",
+    "title": "V-Negozio",
+    "notes": "",
+    "uid": "2026-12-13-09:30-V-Negozio@effiplan-html"
   }
 ]
