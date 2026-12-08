@@ -17,11 +17,11 @@
   },
   {
     "date": "2026-12-04",
-    "start": "15:30",
+    "start": "15:00",
     "end": "18:00",
     "title": "V-Negozio",
     "notes": "Attribuzione : V-Negozio (V-00025669) | Luogo : MONTAGNA-WILD-CICLO- (00025669) | Attività/Qualif. : Vendita (V)",
-    "uid": "2026-12-04-15:30-V-Negozio@effiplan-pdf"
+    "uid": "2026-12-04-15:00-V-Negozio@effiplan-pdf"
   },
   {
     "date": "2026-12-04",
@@ -368,6 +368,14 @@
     "uid": "2027-01-05-09:30-TRUCKTOPEG@effiplan-pdf"
   },
   {
+    "date": "2027-01-06",
+    "start": "13:00",
+    "end": "19:00",
+    "title": "V-Negozio",
+    "notes": "Attribuzione : V-Negozio (V-00025669) | Luogo : MONTAGNA-WILD-CICLO- (00025669) | Attività/Qualif. : Vendita (V)",
+    "uid": "2027-01-06-13:00-V-Negozio@effiplan-pdf"
+  },
+  {
     "date": "2027-01-07",
     "start": "08:30",
     "end": "10:00",
@@ -382,22 +390,6 @@
     "title": "V-Negozio",
     "notes": "Attribuzione : V-Negozio (V-00025669) | Luogo : MONTAGNA-WILD-CICLO- (00025669) | Attività/Qualif. : Vendita (V)",
     "uid": "2027-01-07-10:00-V-Negozio@effiplan-pdf"
-  },
-  {
-    "date": "2027-01-08",
-    "start": "14:00",
-    "end": "18:00",
-    "title": "V-Negozio",
-    "notes": "Attribuzione : V-Negozio (V-00025669) | Luogo : MONTAGNA-WILD-CICLO- (00025669) | Attività/Qualif. : Vendita (V)",
-    "uid": "2027-01-08-14:00-V-Negozio@effiplan-pdf"
-  },
-  {
-    "date": "2027-01-08",
-    "start": "18:00",
-    "end": "20:00",
-    "title": "TRUCKTOPEG",
-    "notes": "Attribuzione : TRUCKTOPEG (MIR-01001162) | Luogo : General Services (01001162) | Attività/Qualif. : MIR (MIR)",
-    "uid": "2027-01-08-18:00-TRUCKTOPEG@effiplan-pdf"
   },
   {
     "date": "2027-01-09",
