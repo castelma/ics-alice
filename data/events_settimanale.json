@@ -3,9 +3,9 @@
     "date": "2026-12-06",
     "start": "14:15",
     "end": "19:15",
-    "title": "V-Negozio",
+    "title": "V-MONTAGNA",
     "notes": "",
-    "uid": "2026-12-06-14:15-V-Negozio@effiplan-html"
+    "uid": "2026-12-06-14:15-V-MONTAGNA@effiplan-html"
   },
   {
     "date": "2026-12-06",
@@ -19,9 +19,9 @@
     "date": "2026-12-07",
     "start": "14:15",
     "end": "16:30",
-    "title": "V-Negozio",
+    "title": "V-MONTAGNA",
     "notes": "",
-    "uid": "2026-12-07-14:15-V-Negozio@effiplan-html"
+    "uid": "2026-12-07-14:15-V-MONTAGNA@effiplan-html"
   },
   {
     "date": "2026-12-07",
@@ -51,17 +51,17 @@
     "date": "2026-12-08",
     "start": "09:30",
     "end": "14:30",
-    "title": "V-Negozio",
+    "title": "V-MONTAGNA",
     "notes": "",
-    "uid": "2026-12-08-09:30-V-Negozio@effiplan-html"
+    "uid": "2026-12-08-09:30-V-MONTAGNA@effiplan-html"
   },
   {
     "date": "2026-12-10",
     "start": "14:15",
     "end": "19:15",
-    "title": "V-Negozio",
+    "title": "V-MONTAGNA",
     "notes": "",
-    "uid": "2026-12-10-14:15-V-Negozio@effiplan-html"
+    "uid": "2026-12-10-14:15-V-MONTAGNA@effiplan-html"
   },
   {
     "date": "2026-12-10",
@@ -73,11 +73,19 @@
   },
   {
     "date": "2026-12-12",
-    "start": "13:30",
-    "end": "19:30",
+    "start": "14:15",
+    "end": "19:15",
     "title": "V-FITNESS-",
     "notes": "",
-    "uid": "2026-12-12-13:30-V-FITNESS-@effiplan-html"
+    "uid": "2026-12-12-14:15-V-FITNESS-@effiplan-html"
+  },
+  {
+    "date": "2026-12-12",
+    "start": "19:15",
+    "end": "20:15",
+    "title": "A-Cashier",
+    "notes": "",
+    "uid": "2026-12-12-19:15-A-Cashier@effiplan-html"
   },
   {
     "date": "2026-12-13",
@@ -91,8 +99,8 @@
     "date": "2026-12-13",
     "start": "09:30",
     "end": "14:30",
-    "title": "V-Negozio",
+    "title": "V-MONTAGNA",
     "notes": "",
-    "uid": "2026-12-13-09:30-V-Negozio@effiplan-html"
+    "uid": "2026-12-13-09:30-V-MONTAGNA@effiplan-html"
   }
 ]
