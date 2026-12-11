@@ -177,11 +177,11 @@
   },
   {
     "date": "2026-12-14",
-    "start": "16:00",
+    "start": "16:30",
     "end": "19:15",
     "title": "V-MONTAGNA",
     "notes": "Attribuzione : V-MONTAGNA (V-00025669) | Luogo : MONTAGNA-WILD-CICLO- (00025669) | Attività/Qualif. : Vendita (V)",
-    "uid": "2026-12-14-16:00-V-MONTAGNA@effiplan-pdf"
+    "uid": "2026-12-14-16:30-V-MONTAGNA@effiplan-pdf"
   },
   {
     "date": "2026-12-14",
@@ -190,6 +190,14 @@
     "title": "A-Cashier",
     "notes": "Attribuzione : A-Cashier (A-02001162) | Luogo : Cashier Services (02001162) | Attività/Qualif. : Accoglienza (A)",
     "uid": "2026-12-14-19:15-A-Cashier@effiplan-pdf"
+  },
+  {
+    "date": "2026-12-14",
+    "start": "20:15",
+    "end": "20:45",
+    "title": "SMW (SMARTWORK)",
+    "notes": "(SMARTWORK) SMW (20:15 - 20:45) | Orario: 20:15 - 20:45",
+    "uid": "2026-12-14-20:15-SMW_(SMARTWORK)@effiplan-pdf"
   },
   {
     "date": "2026-12-16",
