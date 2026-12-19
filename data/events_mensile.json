@@ -422,5 +422,85 @@
     "title": "A-Cashier",
     "notes": "Attribuzione : A-Cashier (A-02001162) | Luogo : Cashier Services (02001162) | Attività/Qualif. : Accoglienza (A)",
     "uid": "2027-01-09-18:15-A-Cashier@effiplan-pdf"
+  },
+  {
+    "date": "2027-01-10",
+    "start": "08:30",
+    "end": "10:00",
+    "title": "A-Cashier",
+    "notes": "Attribuzione : A-Cashier (A-02001162) | Luogo : Cashier Services (02001162) | Attività/Qualif. : Accoglienza (A)",
+    "uid": "2027-01-10-08:30-A-Cashier@effiplan-pdf"
+  },
+  {
+    "date": "2027-01-10",
+    "start": "10:00",
+    "end": "14:30",
+    "title": "V-MONTAGNA",
+    "notes": "Attribuzione : V-MONTAGNA (V-00025669) | Luogo : MONTAGNA-WILD-CICLO- (00025669) | Attività/Qualif. : Vendita (V)",
+    "uid": "2027-01-10-10:00-V-MONTAGNA@effiplan-pdf"
+  },
+  {
+    "date": "2027-01-11",
+    "start": "08:30",
+    "end": "10:00",
+    "title": "A-Cashier",
+    "notes": "Attribuzione : A-Cashier (A-02001162) | Luogo : Cashier Services (02001162) | Attività/Qualif. : Accoglienza (A)",
+    "uid": "2027-01-11-08:30-A-Cashier@effiplan-pdf"
+  },
+  {
+    "date": "2027-01-11",
+    "start": "10:00",
+    "end": "14:30",
+    "title": "V-MONTAGNA",
+    "notes": "Attribuzione : V-MONTAGNA (V-00025669) | Luogo : MONTAGNA-WILD-CICLO- (00025669) | Attività/Qualif. : Vendita (V)",
+    "uid": "2027-01-11-10:00-V-MONTAGNA@effiplan-pdf"
+  },
+  {
+    "date": "2027-01-12",
+    "start": "08:30",
+    "end": "10:00",
+    "title": "P-General",
+    "notes": "Attribuzione : P-General (P-01001162) | Luogo : General Services (01001162) | Attività/Qualif. : Permanenza (P)",
+    "uid": "2027-01-12-08:30-P-General@effiplan-pdf"
+  },
+  {
+    "date": "2027-01-12",
+    "start": "10:00",
+    "end": "14:30",
+    "title": "V-MONTAGNA",
+    "notes": "Attribuzione : V-MONTAGNA (V-00025669) | Luogo : MONTAGNA-WILD-CICLO- (00025669) | Attività/Qualif. : Vendita (V)",
+    "uid": "2027-01-12-10:00-V-MONTAGNA@effiplan-pdf"
+  },
+  {
+    "date": "2027-01-13",
+    "start": "16:15",
+    "end": "19:00",
+    "title": "V-MONTAGNA",
+    "notes": "Attribuzione : V-MONTAGNA (V-00025669) | Luogo : MONTAGNA-WILD-CICLO- (00025669) | Attività/Qualif. : Vendita (V)",
+    "uid": "2027-01-13-16:15-V-MONTAGNA@effiplan-pdf"
+  },
+  {
+    "date": "2027-01-13",
+    "start": "19:00",
+    "end": "20:15",
+    "title": "P-General",
+    "notes": "Attribuzione : P-General (P-01001162) | Luogo : General Services (01001162) | Attività/Qualif. : Permanenza (P)",
+    "uid": "2027-01-13-19:00-P-General@effiplan-pdf"
+  },
+  {
+    "date": "2027-01-14",
+    "start": "09:00",
+    "end": "13:00",
+    "title": "M-General",
+    "notes": "Attribuzione : M-General (M-01001162) | Luogo : General Services (01001162) | Attività/Qualif. : PMI SG (M)",
+    "uid": "2027-01-14-09:00-M-General@effiplan-pdf"
+  },
+  {
+    "date": "2027-01-14",
+    "start": "14:00",
+    "end": "18:00",
+    "title": "M-General",
+    "notes": "Attribuzione : M-General (M-01001162) | Luogo : General Services (01001162) | Attività/Qualif. : PMI SG (M)",
+    "uid": "2027-01-14-14:00-M-General@effiplan-pdf"
   }
 ]
