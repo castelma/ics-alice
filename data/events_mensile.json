@@ -233,6 +233,15 @@
   },
   {
     "date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "start": null,
+    "end": null,
+    "title": "? Abs. (ROL)",
+    "notes": "Richiesta in attesa (ROL)",
+    "uid": "2026-12-19-allday-?_Abs._(ROL)@effiplan-pdf"
+  },
+  {
+    "date": "2026-12-19",
     "start": "08:30",
     "end": "14:30",
     "title": "TRUCKTOPEG",
