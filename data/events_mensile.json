@@ -233,20 +233,19 @@
   },
   {
     "date": "2026-12-19",
-    "end_date": "2026-12-20",
-    "start": null,
-    "end": null,
-    "title": "? Abs. (ROL)",
-    "notes": "Richiesta in attesa (ROL)",
-    "uid": "2026-12-19-allday-?_Abs._(ROL)@effiplan-pdf"
-  },
-  {
-    "date": "2026-12-19",
     "start": "08:30",
-    "end": "14:30",
+    "end": "12:30",
     "title": "TRUCKTOPEG",
     "notes": "Attribuzione : TRUCKTOPEG (MIR-01001162) | Luogo : General Services (01001162) | Attività/Qualif. : MIR (MIR)",
     "uid": "2026-12-19-08:30-TRUCKTOPEG@effiplan-pdf"
+  },
+  {
+    "date": "2026-12-19",
+    "start": "12:30",
+    "end": "14:30",
+    "title": "Abs. (ROL)",
+    "notes": "(ROL) ROL (12:30 - 14:30) | Orario: 12:30 - 14:30",
+    "uid": "2026-12-19-12:30-Abs._(ROL)@effiplan-pdf"
   },
   {
     "date": "2026-12-20",
