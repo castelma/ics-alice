@@ -280,6 +280,22 @@
     "uid": "2026-12-21-10:00-V-MONTAGNA@effiplan-pdf"
   },
   {
+    "date": "2026-12-23",
+    "start": "09:00",
+    "end": "13:00",
+    "title": "TRUCKTOPEG",
+    "notes": "Attribuzione : TRUCKTOPEG (MIR-01001162) | Luogo : General Services (01001162) | Attività/Qualif. : MIR (MIR)",
+    "uid": "2026-12-23-09:00-TRUCKTOPEG@effiplan-pdf"
+  },
+  {
+    "date": "2026-12-23",
+    "start": "09:00",
+    "end": "13:00",
+    "title": "O.SUPP (O.SUPP)",
+    "notes": "(O.SUPP) O.SUPP (09:00 - 13:00) | Orario: 09:00 - 13:00",
+    "uid": "2026-12-23-09:00-O.SUPP_(O.SUPP)@effiplan-pdf"
+  },
+  {
     "date": "2026-12-24",
     "start": "13:15",
     "end": "18:15",
