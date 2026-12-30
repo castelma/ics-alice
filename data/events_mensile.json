@@ -417,19 +417,11 @@
   },
   {
     "date": "2027-01-07",
-    "start": "08:30",
-    "end": "10:00",
-    "title": "P-General",
-    "notes": "Attribuzione : P-General (P-01001162) | Luogo : General Services (01001162) | Attività/Qualif. : Permanenza (P)",
-    "uid": "2027-01-07-08:30-P-General@effiplan-pdf"
-  },
-  {
-    "date": "2027-01-07",
-    "start": "10:00",
-    "end": "14:30",
-    "title": "V-MONTAGNA",
-    "notes": "Attribuzione : V-MONTAGNA (V-00025669) | Luogo : MONTAGNA-WILD-CICLO- (00025669) | Attività/Qualif. : Vendita (V)",
-    "uid": "2027-01-07-10:00-V-MONTAGNA@effiplan-pdf"
+    "start": "09:30",
+    "end": "15:30",
+    "title": "TRUCKTOPEG",
+    "notes": "Attribuzione : TRUCKTOPEG (MIR-01001162) | Luogo : General Services (01001162) | Attività/Qualif. : MIR (MIR)",
+    "uid": "2027-01-07-09:30-TRUCKTOPEG@effiplan-pdf"
   },
   {
     "date": "2027-01-09",
@@ -467,9 +459,9 @@
     "date": "2027-01-12",
     "start": "08:30",
     "end": "10:00",
-    "title": "A-Cashier",
-    "notes": "Attribuzione : A-Cashier (A-02001162) | Luogo : Cashier Services (02001162) | Attività/Qualif. : Accoglienza (A)",
-    "uid": "2027-01-12-08:30-A-Cashier@effiplan-pdf"
+    "title": "P-General",
+    "notes": "Attribuzione : P-General (P-01001162) | Luogo : General Services (01001162) | Attività/Qualif. : Permanenza (P)",
+    "uid": "2027-01-12-08:30-P-General@effiplan-pdf"
   },
   {
     "date": "2027-01-12",
